@@ -7,8 +7,9 @@ Approvals emit a `decision` event verifiable from the transaction hash;
 rejections fail the invocation with a typed error, so the failed transaction
 is itself the on-chain proof.
 
-Built for **Stellar Hacks: Full Orbit** (DoraHacks). Work in progress —
-started 14 Dec 2026, submission deadline 30 Dec 2026 03:00 WIB.
+Built for **Stellar Hacks: Full Orbit** (DoraHacks), 14–23 Dec 2026.
+Live on Stellar testnet; see the contract IDs and transaction evidence
+below, and `DEMO.md` for the read-only approve/reject demo.
 
 ## Status
 
@@ -42,7 +43,8 @@ started 14 Dec 2026, submission deadline 30 Dec 2026 03:00 WIB.
   session
 - [x] Demo script with tx-hash evidence (`DEMO.md`: approve / over-cap /
   not-allowlisted checks against the live contract, decision log)
-- [ ] Push to GitHub
+- [x] Pushed to GitHub (23 Dec 2026):
+  https://github.com/grasxlav/policy-guarded-agent-wallet
 
 ## Build & test
 

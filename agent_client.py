@@ -25,7 +25,7 @@ from stellar_sdk import Network, SorobanServer, TransactionBuilder, scval
 from stellar_sdk import xdr as stellar_xdr
 
 RPC_URL = "https://soroban-testnet.stellar.org"
-CONTRACT_ID = "CDLEJJY4NLQMXC47VREJFPRP3FV5FTKIFIOOZSODNZGMJ52KYGRGI6P5"
+CONTRACT_ID = "CBOYNKVPCLWUZLHHKOTLROOSG57JH63JM2FZB4HSMSMYYH3WNFQ6BFVJ"
 # Public owner account, used only as the simulation source account.
 # Simulation never signs or submits, so no secret is involved.
 SIM_SOURCE = "GCNSD4IRKPA2ZB52YN5TNSCC3O3CCN4GZLK7EQ26LD3I6PRC5ZN6A6XZ"
